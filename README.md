@@ -124,7 +124,7 @@ Muốn train đầy đủ cần tải thêm dữ liệu từ MT5:
 
 ## 📚 Tham Khảo
 
-- [MoonDev's DRL Bot](https://github.com/forbbiden403/tradingbot) — Nguồn cảm hứng
+- [MoonDev's DRL Bot](https://github.com/hungpixi) — Nguồn cảm hứng
 - [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) — Thuật toán PPO
 - [Gymnasium](https://gymnasium.farama.org/) — Môi trường RL
 
